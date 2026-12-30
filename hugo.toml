@@ -90,6 +90,10 @@ Prior to King’s, I was a Research Assistant at the Computing and Informatics R
   title = "News"
 
   [[params.projects.items]]
+  title = "2026-11"
+  content = "🏆 One first-author paper was accepted at AAAI 2027 as an **Oral** presentation!"
+
+  [[params.projects.items]]
   title = "2026-09"
   content = "🎯 Three papers were accepted at NeurIPS 2026!"
 
@@ -148,6 +152,15 @@ Prior to King’s, I was a Research Assistant at the Computing and Informatics R
   [params.achievements]
   enable = true
   title = "Featured Publications"
+
+  [[params.achievements.items]]
+  title = "Fair Image Classifiers Under Unknown Distribution Shifts"
+  authors = "**Tangzheng Lian**, Yijing Ren, Guanhe Huang, Guanyu Hu, Oya Celiktutan"
+  status = "Accepted at AAAI 2027 (**Oral Presentation**)"
+  venue = "AAAI"
+  year = "2027"
+  distinction = "Oral"
+  paper = "https://arxiv.org/abs/2612.09088"
 
   [[params.achievements.items]]
   title = "A Closed-Form Solution for Debiasing Vision-Language Models with Utility Guarantees Across Modalities and Tasks"
@@ -212,6 +225,14 @@ Prior to King’s, I was a Research Assistant at the Computing and Informatics R
   venue = "FG"
   year = "2026"
   paper = "https://ieeexplore.ieee.org/abstract/document/11557017"
+
+  [[params.achievements.items]]
+  title = "When Gaze Meets Speech: Multimodal Multi-Person Speech and Gaze Behaviour Understanding"
+  authors = "Cheng Peng, **Tangzheng Lian**, Oya Celiktutan"
+  status = "In Proceedings of the British Machine Vision Conference (BMVC), 2026."
+  venue = "BMVC"
+  year = "2026"
+  paper = "https://bmvc2026.bmva.org/proceedings/papers/paper_00430/"
 
   [[params.achievements.items]]
   title = "Supervised Contrastive Learning with Identity-Label Embeddings for Facial Action Unit Recognition"
