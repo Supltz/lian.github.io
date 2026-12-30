@@ -2,11 +2,11 @@
 {{ $items := .Site.Params.achievements.items }}
 <section id="achievements" class="page-section" data-section aria-labelledby="publications-heading">
   <h2 id="publications-heading" class="section-heading">Selected Publications</h2>
-  <div class="publications-list">{{ range first 5 $items }}{{ partial "sections/achievements/item.html" . }}{{ end }}</div>
-  {{ if gt (len $items) 5 }}
+  <div class="publications-list">{{ range first 6 $items }}{{ partial "sections/achievements/item.html" . }}{{ end }}</div>
+  {{ if gt (len $items) 6 }}
   <details class="archive papers-archive">
     {{ partial "academic/disclosure.html" (dict "label" "publications") }}
-    <div class="publications-list">{{ range after 5 $items }}{{ partial "sections/achievements/item.html" . }}{{ end }}</div>
+    <div class="publications-list">{{ range after 6 $items }}{{ partial "sections/achievements/item.html" . }}{{ end }}</div>
   </details>
   {{ end }}
 </section>
